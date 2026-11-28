@@ -12,7 +12,7 @@
     "typecheck": "tsc --noEmit"
   },
   "keywords": ["chat", "firestore", "postgres", "typescript", "nodejs"],
-  "author": "Chetan Pawar",
+  "author": "Shweta Patel",
   "license": "MIT",
   "dependencies": {
     "cors": "^2.8.5",

@@ -108,7 +108,7 @@ Errors:
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/DevChetan98/chat-backend-firestore.git
+git clone https://github.com/ShwetaP977/test.git
 cd chat-backend-firestore
 npm install
 ```
@@ -226,4 +226,4 @@ src/
 
 ## Author
 
-Chetan Pawar — [github.com/DevChetan98](https://github.com/DevChetan98)
+Shweta Patel — [github.com/ShwetaP977](https://github.com/ShwetaP977)
